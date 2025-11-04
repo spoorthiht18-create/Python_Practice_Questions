@@ -1,0 +1,1000 @@
+{"timestamp": "2025-10-13 20:00:00", "level": "WARN", "message": "Cache miss for key: user_123", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:00:01", "level": "ERROR", "message": "Invalid user token", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:00:02", "level": "INFO", "message": "Email notification sent", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:00:03", "level": "WARN", "message": "User logged in successfully", "service": "UserService"}
+{"timestamp": "2025-10-13 20:00:04", "level": "WARN", "message": "Invalid user token", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:00:05", "level": "INFO", "message": "Invalid user token", "service": "UserService"}
+{"timestamp": "2025-10-13 20:00:06", "level": "INFO", "message": "DB failed to connect", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:00:07", "level": "WARN", "message": "User registration completed", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:00:08", "level": "INFO", "message": "User registration completed", "service": "UserService"}
+{"timestamp": "2025-10-13 20:00:09", "level": "INFO", "message": "DB failed to connect", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:00:10", "level": "WARN", "message": "Email notification sent", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:00:11", "level": "ERROR", "message": "DB failed to connect", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:00:12", "level": "INFO", "message": "Payment processed successfully", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:00:13", "level": "ERROR", "message": "Payment processed successfully", "service": "UserService"}
+{"timestamp": "2025-10-13 20:00:14", "level": "INFO", "message": "Order dispatched", "service": "UserService"}
+{"timestamp": "2025-10-13 20:00:15", "level": "WARN", "message": "Order dispatched", "service": "UserService"}
+{"timestamp": "2025-10-13 20:00:16", "level": "WARN", "message": "DB failed to connect", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:00:17", "level": "INFO", "message": "User registration completed", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:00:18", "level": "WARN", "message": "Low inventory alert", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:00:19", "level": "INFO", "message": "Invalid user token", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:00:20", "level": "ERROR", "message": "Cache miss for key: user_123", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:00:21", "level": "INFO", "message": "Low inventory alert", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:00:22", "level": "INFO", "message": "User logged in successfully", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:00:23", "level": "ERROR", "message": "Order dispatched", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:00:24", "level": "ERROR", "message": "User logged in successfully", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:00:25", "level": "WARN", "message": "Email notification sent", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:00:26", "level": "INFO", "message": "Low inventory alert", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:00:27", "level": "INFO", "message": "Cache miss for key: user_123", "service": "UserService"}
+{"timestamp": "2025-10-13 20:00:28", "level": "INFO", "message": "Email notification sent", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:00:29", "level": "ERROR", "message": "DB failed to connect", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:00:30", "level": "ERROR", "message": "User logged in successfully", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:00:31", "level": "INFO", "message": "Low inventory alert", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:00:32", "level": "WARN", "message": "Cache miss for key: user_123", "service": "UserService"}
+{"timestamp": "2025-10-13 20:00:33", "level": "INFO", "message": "User registration completed", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:00:34", "level": "INFO", "message": "Payment processed successfully", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:00:35", "level": "INFO", "message": "Email notification sent", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:00:36", "level": "ERROR", "message": "Cache miss for key: user_123", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:00:37", "level": "ERROR", "message": "Invalid user token", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:00:38", "level": "INFO", "message": "Cache miss for key: user_123", "service": "UserService"}
+{"timestamp": "2025-10-13 20:00:39", "level": "WARN", "message": "Order dispatched", "service": "UserService"}
+{"timestamp": "2025-10-13 20:00:40", "level": "ERROR", "message": "DB failed to connect", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:00:41", "level": "INFO", "message": "User logged in successfully", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:00:42", "level": "INFO", "message": "Timeout while calling API", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:00:43", "level": "WARN", "message": "User registration completed", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:00:44", "level": "DEBUG", "message": "Low inventory alert", "service": "UserService"}
+{"timestamp": "2025-10-13 20:00:45", "level": "ERROR", "message": "Invalid user token", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:00:46", "level": "INFO", "message": "Email notification sent", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:00:47", "level": "INFO", "message": "Invalid user token", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:00:48", "level": "ERROR", "message": "Timeout while calling API", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:00:49", "level": "WARN", "message": "Invalid user token", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:00:50", "level": "WARN", "message": "User logged in successfully", "service": "UserService"}
+{"timestamp": "2025-10-13 20:00:51", "level": "ERROR", "message": "User logged in successfully", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:00:52", "level": "WARN", "message": "Email notification sent", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:00:53", "level": "WARN", "message": "User logged in successfully", "service": "UserService"}
+{"timestamp": "2025-10-13 20:00:54", "level": "INFO", "message": "Invalid user token", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:00:55", "level": "INFO", "message": "Invalid user token", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:00:56", "level": "WARN", "message": "User logged in successfully", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:00:57", "level": "INFO", "message": "User registration completed", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:00:58", "level": "INFO", "message": "Timeout while calling API", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:00:59", "level": "INFO", "message": "DB failed to connect", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:01:00", "level": "WARN", "message": "Invalid user token", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:01:01", "level": "INFO", "message": "DB failed to connect", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:01:02", "level": "INFO", "message": "Low inventory alert", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:01:03", "level": "INFO", "message": "Cache miss for key: user_123", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:01:04", "level": "INFO", "message": "User registration completed", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:01:05", "level": "INFO", "message": "DB failed to connect", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:01:06", "level": "INFO", "message": "User logged in successfully", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:01:07", "level": "WARN", "message": "Invalid user token", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:01:08", "level": "INFO", "message": "Email notification sent", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:01:09", "level": "WARN", "message": "DB failed to connect", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:01:10", "level": "INFO", "message": "Invalid user token", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:01:11", "level": "INFO", "message": "Payment processed successfully", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:01:12", "level": "INFO", "message": "User logged in successfully", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:01:13", "level": "ERROR", "message": "Timeout while calling API", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:01:14", "level": "INFO", "message": "Email notification sent", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:01:15", "level": "INFO", "message": "Low inventory alert", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:01:16", "level": "ERROR", "message": "Payment processed successfully", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:01:17", "level": "INFO", "message": "Email notification sent", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:01:18", "level": "INFO", "message": "User registration completed", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:01:19", "level": "ERROR", "message": "Timeout while calling API", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:01:20", "level": "INFO", "message": "Timeout while calling API", "service": "UserService"}
+{"timestamp": "2025-10-13 20:01:21", "level": "WARN", "message": "User logged in successfully", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:01:22", "level": "INFO", "message": "DB failed to connect", "service": "UserService"}
+{"timestamp": "2025-10-13 20:01:23", "level": "ERROR", "message": "User registration completed", "service": "UserService"}
+{"timestamp": "2025-10-13 20:01:24", "level": "INFO", "message": "Order dispatched", "service": "UserService"}
+{"timestamp": "2025-10-13 20:01:25", "level": "INFO", "message": "Timeout while calling API", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:01:26", "level": "WARN", "message": "Order dispatched", "service": "UserService"}
+{"timestamp": "2025-10-13 20:01:27", "level": "WARN", "message": "User logged in successfully", "service": "UserService"}
+{"timestamp": "2025-10-13 20:01:28", "level": "ERROR", "message": "Low inventory alert", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:01:29", "level": "WARN", "message": "User logged in successfully", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:01:30", "level": "INFO", "message": "Invalid user token", "service": "UserService"}
+{"timestamp": "2025-10-13 20:01:31", "level": "INFO", "message": "Payment processed successfully", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:01:32", "level": "WARN", "message": "DB failed to connect", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:01:33", "level": "INFO", "message": "User logged in successfully", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:01:34", "level": "INFO", "message": "Timeout while calling API", "service": "UserService"}
+{"timestamp": "2025-10-13 20:01:35", "level": "INFO", "message": "DB failed to connect", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:01:36", "level": "WARN", "message": "DB failed to connect", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:01:37", "level": "INFO", "message": "Order dispatched", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:01:38", "level": "WARN", "message": "User logged in successfully", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:01:39", "level": "INFO", "message": "Order dispatched", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:01:40", "level": "WARN", "message": "Payment processed successfully", "service": "UserService"}
+{"timestamp": "2025-10-13 20:01:41", "level": "WARN", "message": "Timeout while calling API", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:01:42", "level": "INFO", "message": "Order dispatched", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:01:43", "level": "WARN", "message": "DB failed to connect", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:01:44", "level": "INFO", "message": "Cache miss for key: user_123", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:01:45", "level": "INFO", "message": "Cache miss for key: user_123", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:01:46", "level": "INFO", "message": "User logged in successfully", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:01:47", "level": "INFO", "message": "Cache miss for key: user_123", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:01:48", "level": "WARN", "message": "DB failed to connect", "service": "UserService"}
+{"timestamp": "2025-10-13 20:01:49", "level": "INFO", "message": "Timeout while calling API", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:01:50", "level": "INFO", "message": "Payment processed successfully", "service": "UserService"}
+{"timestamp": "2025-10-13 20:01:51", "level": "WARN", "message": "Low inventory alert", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:01:52", "level": "WARN", "message": "User logged in successfully", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:01:53", "level": "ERROR", "message": "DB failed to connect", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:01:54", "level": "WARN", "message": "DB failed to connect", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:01:55", "level": "ERROR", "message": "User logged in successfully", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:01:56", "level": "ERROR", "message": "Order dispatched", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:01:57", "level": "WARN", "message": "User registration completed", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:01:58", "level": "INFO", "message": "Invalid user token", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:01:59", "level": "INFO", "message": "User logged in successfully", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:02:00", "level": "DEBUG", "message": "Timeout while calling API", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:02:01", "level": "ERROR", "message": "DB failed to connect", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:02:02", "level": "INFO", "message": "DB failed to connect", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:02:03", "level": "INFO", "message": "User logged in successfully", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:02:04", "level": "INFO", "message": "Email notification sent", "service": "UserService"}
+{"timestamp": "2025-10-13 20:02:05", "level": "ERROR", "message": "Email notification sent", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:02:06", "level": "INFO", "message": "Invalid user token", "service": "UserService"}
+{"timestamp": "2025-10-13 20:02:07", "level": "INFO", "message": "Email notification sent", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:02:08", "level": "WARN", "message": "Order dispatched", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:02:09", "level": "WARN", "message": "Email notification sent", "service": "UserService"}
+{"timestamp": "2025-10-13 20:02:10", "level": "WARN", "message": "Order dispatched", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:02:11", "level": "INFO", "message": "Cache miss for key: user_123", "service": "UserService"}
+{"timestamp": "2025-10-13 20:02:12", "level": "INFO", "message": "Timeout while calling API", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:02:13", "level": "WARN", "message": "User registration completed", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:02:14", "level": "ERROR", "message": "DB failed to connect", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:02:15", "level": "WARN", "message": "Invalid user token", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:02:16", "level": "INFO", "message": "Email notification sent", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:02:17", "level": "INFO", "message": "Cache miss for key: user_123", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:02:18", "level": "INFO", "message": "Low inventory alert", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:02:19", "level": "INFO", "message": "User logged in successfully", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:02:20", "level": "INFO", "message": "User logged in successfully", "service": "UserService"}
+{"timestamp": "2025-10-13 20:02:21", "level": "INFO", "message": "User logged in successfully", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:02:22", "level": "INFO", "message": "Email notification sent", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:02:23", "level": "DEBUG", "message": "User registration completed", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:02:24", "level": "INFO", "message": "Invalid user token", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:02:25", "level": "INFO", "message": "Timeout while calling API", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:02:26", "level": "WARN", "message": "User registration completed", "service": "UserService"}
+{"timestamp": "2025-10-13 20:02:27", "level": "INFO", "message": "User logged in successfully", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:02:28", "level": "INFO", "message": "Timeout while calling API", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:02:29", "level": "INFO", "message": "Timeout while calling API", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:02:30", "level": "WARN", "message": "User logged in successfully", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:02:31", "level": "INFO", "message": "Invalid user token", "service": "UserService"}
+{"timestamp": "2025-10-13 20:02:32", "level": "INFO", "message": "Invalid user token", "service": "UserService"}
+{"timestamp": "2025-10-13 20:02:33", "level": "INFO", "message": "Payment processed successfully", "service": "UserService"}
+{"timestamp": "2025-10-13 20:02:34", "level": "INFO", "message": "User logged in successfully", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:02:35", "level": "WARN", "message": "DB failed to connect", "service": "UserService"}
+{"timestamp": "2025-10-13 20:02:36", "level": "ERROR", "message": "User logged in successfully", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:02:37", "level": "INFO", "message": "Order dispatched", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:02:38", "level": "INFO", "message": "Payment processed successfully", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:02:39", "level": "DEBUG", "message": "Low inventory alert", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:02:40", "level": "INFO", "message": "Email notification sent", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:02:41", "level": "WARN", "message": "Timeout while calling API", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:02:42", "level": "INFO", "message": "User logged in successfully", "service": "UserService"}
+{"timestamp": "2025-10-13 20:02:43", "level": "INFO", "message": "User registration completed", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:02:44", "level": "WARN", "message": "Low inventory alert", "service": "UserService"}
+{"timestamp": "2025-10-13 20:02:45", "level": "INFO", "message": "Low inventory alert", "service": "UserService"}
+{"timestamp": "2025-10-13 20:02:46", "level": "INFO", "message": "Low inventory alert", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:02:47", "level": "WARN", "message": "User logged in successfully", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:02:48", "level": "INFO", "message": "Invalid user token", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:02:49", "level": "WARN", "message": "Order dispatched", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:02:50", "level": "ERROR", "message": "Email notification sent", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:02:51", "level": "INFO", "message": "User logged in successfully", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:02:52", "level": "INFO", "message": "Email notification sent", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:02:53", "level": "INFO", "message": "Invalid user token", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:02:54", "level": "INFO", "message": "User logged in successfully", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:02:55", "level": "INFO", "message": "Invalid user token", "service": "UserService"}
+{"timestamp": "2025-10-13 20:02:56", "level": "INFO", "message": "Cache miss for key: user_123", "service": "UserService"}
+{"timestamp": "2025-10-13 20:02:57", "level": "INFO", "message": "Cache miss for key: user_123", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:02:58", "level": "INFO", "message": "Email notification sent", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:02:59", "level": "INFO", "message": "Order dispatched", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:03:00", "level": "INFO", "message": "DB failed to connect", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:03:01", "level": "DEBUG", "message": "Timeout while calling API", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:03:02", "level": "INFO", "message": "DB failed to connect", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:03:03", "level": "WARN", "message": "Cache miss for key: user_123", "service": "UserService"}
+{"timestamp": "2025-10-13 20:03:04", "level": "INFO", "message": "User logged in successfully", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:03:05", "level": "INFO", "message": "User logged in successfully", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:03:06", "level": "INFO", "message": "Email notification sent", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:03:07", "level": "WARN", "message": "Payment processed successfully", "service": "UserService"}
+{"timestamp": "2025-10-13 20:03:08", "level": "WARN", "message": "User registration completed", "service": "UserService"}
+{"timestamp": "2025-10-13 20:03:09", "level": "INFO", "message": "User logged in successfully", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:03:10", "level": "WARN", "message": "DB failed to connect", "service": "UserService"}
+{"timestamp": "2025-10-13 20:03:11", "level": "DEBUG", "message": "Invalid user token", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:03:12", "level": "WARN", "message": "User logged in successfully", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:03:13", "level": "DEBUG", "message": "Cache miss for key: user_123", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:03:14", "level": "WARN", "message": "Timeout while calling API", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:03:15", "level": "INFO", "message": "Timeout while calling API", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:03:16", "level": "INFO", "message": "Low inventory alert", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:03:17", "level": "INFO", "message": "DB failed to connect", "service": "UserService"}
+{"timestamp": "2025-10-13 20:03:18", "level": "INFO", "message": "Payment processed successfully", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:03:19", "level": "INFO", "message": "Low inventory alert", "service": "UserService"}
+{"timestamp": "2025-10-13 20:03:20", "level": "INFO", "message": "Cache miss for key: user_123", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:03:21", "level": "INFO", "message": "Payment processed successfully", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:03:22", "level": "INFO", "message": "Payment processed successfully", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:03:23", "level": "WARN", "message": "Low inventory alert", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:03:24", "level": "INFO", "message": "User logged in successfully", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:03:25", "level": "ERROR", "message": "Timeout while calling API", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:03:26", "level": "ERROR", "message": "Timeout while calling API", "service": "UserService"}
+{"timestamp": "2025-10-13 20:03:27", "level": "INFO", "message": "Low inventory alert", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:03:28", "level": "WARN", "message": "Timeout while calling API", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:03:29", "level": "DEBUG", "message": "Low inventory alert", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:03:30", "level": "ERROR", "message": "Low inventory alert", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:03:31", "level": "INFO", "message": "Invalid user token", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:03:32", "level": "ERROR", "message": "Email notification sent", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:03:33", "level": "WARN", "message": "Payment processed successfully", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:03:34", "level": "WARN", "message": "Invalid user token", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:03:35", "level": "DEBUG", "message": "User logged in successfully", "service": "UserService"}
+{"timestamp": "2025-10-13 20:03:36", "level": "ERROR", "message": "Email notification sent", "service": "UserService"}
+{"timestamp": "2025-10-13 20:03:37", "level": "INFO", "message": "DB failed to connect", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:03:38", "level": "WARN", "message": "User registration completed", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:03:39", "level": "INFO", "message": "Timeout while calling API", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:03:40", "level": "INFO", "message": "User logged in successfully", "service": "UserService"}
+{"timestamp": "2025-10-13 20:03:41", "level": "DEBUG", "message": "Invalid user token", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:03:42", "level": "ERROR", "message": "User registration completed", "service": "UserService"}
+{"timestamp": "2025-10-13 20:03:43", "level": "INFO", "message": "Order dispatched", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:03:44", "level": "INFO", "message": "Timeout while calling API", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:03:45", "level": "INFO", "message": "DB failed to connect", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:03:46", "level": "INFO", "message": "Timeout while calling API", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:03:47", "level": "INFO", "message": "Email notification sent", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:03:48", "level": "INFO", "message": "Payment processed successfully", "service": "UserService"}
+{"timestamp": "2025-10-13 20:03:49", "level": "INFO", "message": "User registration completed", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:03:50", "level": "INFO", "message": "Cache miss for key: user_123", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:03:51", "level": "INFO", "message": "DB failed to connect", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:03:52", "level": "INFO", "message": "DB failed to connect", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:03:53", "level": "INFO", "message": "Email notification sent", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:03:54", "level": "INFO", "message": "User logged in successfully", "service": "UserService"}
+{"timestamp": "2025-10-13 20:03:55", "level": "WARN", "message": "Payment processed successfully", "service": "UserService"}
+{"timestamp": "2025-10-13 20:03:56", "level": "WARN", "message": "Cache miss for key: user_123", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:03:57", "level": "INFO", "message": "Low inventory alert", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:03:58", "level": "WARN", "message": "Payment processed successfully", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:03:59", "level": "DEBUG", "message": "Cache miss for key: user_123", "service": "UserService"}
+{"timestamp": "2025-10-13 20:04:00", "level": "INFO", "message": "Email notification sent", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:04:01", "level": "INFO", "message": "Payment processed successfully", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:04:02", "level": "INFO", "message": "Email notification sent", "service": "UserService"}
+{"timestamp": "2025-10-13 20:04:03", "level": "INFO", "message": "User logged in successfully", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:04:04", "level": "INFO", "message": "Email notification sent", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:04:05", "level": "WARN", "message": "Low inventory alert", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:04:06", "level": "INFO", "message": "DB failed to connect", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:04:07", "level": "WARN", "message": "Order dispatched", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:04:08", "level": "ERROR", "message": "Order dispatched", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:04:09", "level": "WARN", "message": "Email notification sent", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:04:10", "level": "INFO", "message": "DB failed to connect", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:04:11", "level": "INFO", "message": "Email notification sent", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:04:12", "level": "INFO", "message": "Email notification sent", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:04:13", "level": "INFO", "message": "Timeout while calling API", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:04:14", "level": "INFO", "message": "Invalid user token", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:04:15", "level": "INFO", "message": "Email notification sent", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:04:16", "level": "INFO", "message": "Email notification sent", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:04:17", "level": "INFO", "message": "DB failed to connect", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:04:18", "level": "INFO", "message": "Timeout while calling API", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:04:19", "level": "INFO", "message": "Invalid user token", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:04:20", "level": "INFO", "message": "Order dispatched", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:04:21", "level": "ERROR", "message": "Email notification sent", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:04:22", "level": "ERROR", "message": "Payment processed successfully", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:04:23", "level": "INFO", "message": "Timeout while calling API", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:04:24", "level": "ERROR", "message": "User registration completed", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:04:25", "level": "ERROR", "message": "Invalid user token", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:04:26", "level": "INFO", "message": "Cache miss for key: user_123", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:04:27", "level": "INFO", "message": "Order dispatched", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:04:28", "level": "WARN", "message": "Payment processed successfully", "service": "UserService"}
+{"timestamp": "2025-10-13 20:04:29", "level": "WARN", "message": "User registration completed", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:04:30", "level": "DEBUG", "message": "Cache miss for key: user_123", "service": "UserService"}
+{"timestamp": "2025-10-13 20:04:31", "level": "INFO", "message": "Email notification sent", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:04:32", "level": "ERROR", "message": "Cache miss for key: user_123", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:04:33", "level": "INFO", "message": "Order dispatched", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:04:34", "level": "INFO", "message": "Low inventory alert", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:04:35", "level": "INFO", "message": "Cache miss for key: user_123", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:04:36", "level": "INFO", "message": "Cache miss for key: user_123", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:04:37", "level": "INFO", "message": "User registration completed", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:04:38", "level": "ERROR", "message": "Cache miss for key: user_123", "service": "UserService"}
+{"timestamp": "2025-10-13 20:04:39", "level": "ERROR", "message": "Order dispatched", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:04:40", "level": "INFO", "message": "Cache miss for key: user_123", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:04:41", "level": "INFO", "message": "User registration completed", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:04:42", "level": "INFO", "message": "Order dispatched", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:04:43", "level": "INFO", "message": "Low inventory alert", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:04:44", "level": "ERROR", "message": "Cache miss for key: user_123", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:04:45", "level": "INFO", "message": "DB failed to connect", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:04:46", "level": "WARN", "message": "DB failed to connect", "service": "UserService"}
+{"timestamp": "2025-10-13 20:04:47", "level": "INFO", "message": "Invalid user token", "service": "UserService"}
+{"timestamp": "2025-10-13 20:04:48", "level": "ERROR", "message": "Low inventory alert", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:04:49", "level": "INFO", "message": "User logged in successfully", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:04:50", "level": "INFO", "message": "Email notification sent", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:04:51", "level": "INFO", "message": "Cache miss for key: user_123", "service": "UserService"}
+{"timestamp": "2025-10-13 20:04:52", "level": "ERROR", "message": "User registration completed", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:04:53", "level": "INFO", "message": "Order dispatched", "service": "UserService"}
+{"timestamp": "2025-10-13 20:04:54", "level": "WARN", "message": "Order dispatched", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:04:55", "level": "WARN", "message": "User logged in successfully", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:04:56", "level": "INFO", "message": "Email notification sent", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:04:57", "level": "ERROR", "message": "Invalid user token", "service": "UserService"}
+{"timestamp": "2025-10-13 20:04:58", "level": "WARN", "message": "Email notification sent", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:04:59", "level": "ERROR", "message": "Invalid user token", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:05:00", "level": "INFO", "message": "Low inventory alert", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:05:01", "level": "INFO", "message": "User logged in successfully", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:05:02", "level": "INFO", "message": "User registration completed", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:05:03", "level": "INFO", "message": "Low inventory alert", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:05:04", "level": "WARN", "message": "Timeout while calling API", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:05:05", "level": "INFO", "message": "Payment processed successfully", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:05:06", "level": "INFO", "message": "Low inventory alert", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:05:07", "level": "INFO", "message": "Timeout while calling API", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:05:08", "level": "WARN", "message": "Cache miss for key: user_123", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:05:09", "level": "ERROR", "message": "Payment processed successfully", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:05:10", "level": "ERROR", "message": "Timeout while calling API", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:05:11", "level": "INFO", "message": "Email notification sent", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:05:12", "level": "DEBUG", "message": "Order dispatched", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:05:13", "level": "INFO", "message": "Timeout while calling API", "service": "UserService"}
+{"timestamp": "2025-10-13 20:05:14", "level": "INFO", "message": "Low inventory alert", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:05:15", "level": "WARN", "message": "Timeout while calling API", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:05:16", "level": "INFO", "message": "Order dispatched", "service": "UserService"}
+{"timestamp": "2025-10-13 20:05:17", "level": "INFO", "message": "Email notification sent", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:05:18", "level": "WARN", "message": "User registration completed", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:05:19", "level": "INFO", "message": "Cache miss for key: user_123", "service": "UserService"}
+{"timestamp": "2025-10-13 20:05:20", "level": "ERROR", "message": "Email notification sent", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:05:21", "level": "WARN", "message": "Payment processed successfully", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:05:22", "level": "INFO", "message": "Timeout while calling API", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:05:23", "level": "WARN", "message": "Invalid user token", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:05:24", "level": "DEBUG", "message": "Timeout while calling API", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:05:25", "level": "INFO", "message": "Payment processed successfully", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:05:26", "level": "WARN", "message": "Cache miss for key: user_123", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:05:27", "level": "INFO", "message": "Low inventory alert", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:05:28", "level": "ERROR", "message": "Timeout while calling API", "service": "UserService"}
+{"timestamp": "2025-10-13 20:05:29", "level": "ERROR", "message": "User registration completed", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:05:30", "level": "INFO", "message": "Timeout while calling API", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:05:31", "level": "INFO", "message": "User logged in successfully", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:05:32", "level": "WARN", "message": "Low inventory alert", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:05:33", "level": "INFO", "message": "User logged in successfully", "service": "UserService"}
+{"timestamp": "2025-10-13 20:05:34", "level": "ERROR", "message": "Email notification sent", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:05:35", "level": "DEBUG", "message": "User registration completed", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:05:36", "level": "INFO", "message": "Timeout while calling API", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:05:37", "level": "INFO", "message": "Timeout while calling API", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:05:38", "level": "WARN", "message": "Order dispatched", "service": "UserService"}
+{"timestamp": "2025-10-13 20:05:39", "level": "ERROR", "message": "Low inventory alert", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:05:40", "level": "INFO", "message": "Cache miss for key: user_123", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:05:41", "level": "DEBUG", "message": "Payment processed successfully", "service": "UserService"}
+{"timestamp": "2025-10-13 20:05:42", "level": "INFO", "message": "DB failed to connect", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:05:43", "level": "INFO", "message": "Email notification sent", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:05:44", "level": "INFO", "message": "Payment processed successfully", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:05:45", "level": "INFO", "message": "Order dispatched", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:05:46", "level": "INFO", "message": "Email notification sent", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:05:47", "level": "INFO", "message": "User logged in successfully", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:05:48", "level": "INFO", "message": "Order dispatched", "service": "UserService"}
+{"timestamp": "2025-10-13 20:05:49", "level": "INFO", "message": "User logged in successfully", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:05:50", "level": "DEBUG", "message": "Order dispatched", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:05:51", "level": "INFO", "message": "Order dispatched", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:05:52", "level": "ERROR", "message": "Payment processed successfully", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:05:53", "level": "WARN", "message": "Order dispatched", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:05:54", "level": "ERROR", "message": "Invalid user token", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:05:55", "level": "INFO", "message": "User registration completed", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:05:56", "level": "INFO", "message": "Timeout while calling API", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:05:57", "level": "INFO", "message": "Timeout while calling API", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:05:58", "level": "INFO", "message": "Cache miss for key: user_123", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:05:59", "level": "ERROR", "message": "Invalid user token", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:06:00", "level": "INFO", "message": "DB failed to connect", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:06:01", "level": "WARN", "message": "Low inventory alert", "service": "UserService"}
+{"timestamp": "2025-10-13 20:06:02", "level": "WARN", "message": "Timeout while calling API", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:06:03", "level": "INFO", "message": "Order dispatched", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:06:04", "level": "INFO", "message": "Low inventory alert", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:06:05", "level": "DEBUG", "message": "Timeout while calling API", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:06:06", "level": "WARN", "message": "Timeout while calling API", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:06:07", "level": "INFO", "message": "DB failed to connect", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:06:08", "level": "ERROR", "message": "Payment processed successfully", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:06:09", "level": "INFO", "message": "Timeout while calling API", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:06:10", "level": "INFO", "message": "Email notification sent", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:06:11", "level": "WARN", "message": "Cache miss for key: user_123", "service": "UserService"}
+{"timestamp": "2025-10-13 20:06:12", "level": "ERROR", "message": "User registration completed", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:06:13", "level": "WARN", "message": "Cache miss for key: user_123", "service": "UserService"}
+{"timestamp": "2025-10-13 20:06:14", "level": "INFO", "message": "User registration completed", "service": "UserService"}
+{"timestamp": "2025-10-13 20:06:15", "level": "INFO", "message": "Invalid user token", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:06:16", "level": "INFO", "message": "Invalid user token", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:06:17", "level": "INFO", "message": "User logged in successfully", "service": "UserService"}
+{"timestamp": "2025-10-13 20:06:18", "level": "WARN", "message": "Timeout while calling API", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:06:19", "level": "INFO", "message": "DB failed to connect", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:06:20", "level": "INFO", "message": "Payment processed successfully", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:06:21", "level": "INFO", "message": "Payment processed successfully", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:06:22", "level": "ERROR", "message": "User logged in successfully", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:06:23", "level": "ERROR", "message": "User logged in successfully", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:06:24", "level": "INFO", "message": "Email notification sent", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:06:25", "level": "INFO", "message": "Payment processed successfully", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:06:26", "level": "INFO", "message": "DB failed to connect", "service": "UserService"}
+{"timestamp": "2025-10-13 20:06:27", "level": "INFO", "message": "Email notification sent", "service": "UserService"}
+{"timestamp": "2025-10-13 20:06:28", "level": "INFO", "message": "DB failed to connect", "service": "UserService"}
+{"timestamp": "2025-10-13 20:06:29", "level": "WARN", "message": "Order dispatched", "service": "UserService"}
+{"timestamp": "2025-10-13 20:06:30", "level": "INFO", "message": "Cache miss for key: user_123", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:06:31", "level": "INFO", "message": "Invalid user token", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:06:32", "level": "WARN", "message": "Low inventory alert", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:06:33", "level": "INFO", "message": "Timeout while calling API", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:06:34", "level": "WARN", "message": "Order dispatched", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:06:35", "level": "INFO", "message": "Low inventory alert", "service": "UserService"}
+{"timestamp": "2025-10-13 20:06:36", "level": "INFO", "message": "Payment processed successfully", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:06:37", "level": "ERROR", "message": "User logged in successfully", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:06:38", "level": "WARN", "message": "Low inventory alert", "service": "UserService"}
+{"timestamp": "2025-10-13 20:06:39", "level": "WARN", "message": "Low inventory alert", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:06:40", "level": "INFO", "message": "Payment processed successfully", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:06:41", "level": "INFO", "message": "Low inventory alert", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:06:42", "level": "INFO", "message": "Email notification sent", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:06:43", "level": "INFO", "message": "Timeout while calling API", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:06:44", "level": "INFO", "message": "Cache miss for key: user_123", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:06:45", "level": "WARN", "message": "User logged in successfully", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:06:46", "level": "WARN", "message": "User registration completed", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:06:47", "level": "INFO", "message": "Invalid user token", "service": "UserService"}
+{"timestamp": "2025-10-13 20:06:48", "level": "INFO", "message": "Email notification sent", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:06:49", "level": "INFO", "message": "Payment processed successfully", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:06:50", "level": "WARN", "message": "Timeout while calling API", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:06:51", "level": "INFO", "message": "DB failed to connect", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:06:52", "level": "INFO", "message": "Timeout while calling API", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:06:53", "level": "WARN", "message": "Email notification sent", "service": "UserService"}
+{"timestamp": "2025-10-13 20:06:54", "level": "INFO", "message": "Invalid user token", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:06:55", "level": "WARN", "message": "User logged in successfully", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:06:56", "level": "WARN", "message": "Payment processed successfully", "service": "UserService"}
+{"timestamp": "2025-10-13 20:06:57", "level": "INFO", "message": "DB failed to connect", "service": "UserService"}
+{"timestamp": "2025-10-13 20:06:58", "level": "INFO", "message": "Email notification sent", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:06:59", "level": "WARN", "message": "Cache miss for key: user_123", "service": "UserService"}
+{"timestamp": "2025-10-13 20:07:00", "level": "INFO", "message": "Timeout while calling API", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:07:01", "level": "INFO", "message": "Invalid user token", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:07:02", "level": "INFO", "message": "User logged in successfully", "service": "UserService"}
+{"timestamp": "2025-10-13 20:07:03", "level": "INFO", "message": "Order dispatched", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:07:04", "level": "INFO", "message": "Cache miss for key: user_123", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:07:05", "level": "INFO", "message": "Order dispatched", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:07:06", "level": "INFO", "message": "Cache miss for key: user_123", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:07:07", "level": "DEBUG", "message": "Timeout while calling API", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:07:08", "level": "WARN", "message": "Cache miss for key: user_123", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:07:09", "level": "INFO", "message": "User registration completed", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:07:10", "level": "INFO", "message": "Timeout while calling API", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:07:11", "level": "WARN", "message": "Low inventory alert", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:07:12", "level": "INFO", "message": "User logged in successfully", "service": "UserService"}
+{"timestamp": "2025-10-13 20:07:13", "level": "ERROR", "message": "User registration completed", "service": "UserService"}
+{"timestamp": "2025-10-13 20:07:14", "level": "INFO", "message": "Order dispatched", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:07:15", "level": "WARN", "message": "Low inventory alert", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:07:16", "level": "WARN", "message": "User registration completed", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:07:17", "level": "INFO", "message": "User registration completed", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:07:18", "level": "INFO", "message": "DB failed to connect", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:07:19", "level": "INFO", "message": "Low inventory alert", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:07:20", "level": "WARN", "message": "DB failed to connect", "service": "UserService"}
+{"timestamp": "2025-10-13 20:07:21", "level": "INFO", "message": "Timeout while calling API", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:07:22", "level": "INFO", "message": "DB failed to connect", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:07:23", "level": "DEBUG", "message": "User registration completed", "service": "UserService"}
+{"timestamp": "2025-10-13 20:07:24", "level": "INFO", "message": "Cache miss for key: user_123", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:07:25", "level": "INFO", "message": "DB failed to connect", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:07:26", "level": "INFO", "message": "User logged in successfully", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:07:27", "level": "WARN", "message": "Payment processed successfully", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:07:28", "level": "INFO", "message": "User logged in successfully", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:07:29", "level": "ERROR", "message": "Cache miss for key: user_123", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:07:30", "level": "WARN", "message": "User registration completed", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:07:31", "level": "INFO", "message": "User logged in successfully", "service": "UserService"}
+{"timestamp": "2025-10-13 20:07:32", "level": "INFO", "message": "Low inventory alert", "service": "UserService"}
+{"timestamp": "2025-10-13 20:07:33", "level": "INFO", "message": "User registration completed", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:07:34", "level": "INFO", "message": "User registration completed", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:07:35", "level": "ERROR", "message": "User registration completed", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:07:36", "level": "INFO", "message": "Timeout while calling API", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:07:37", "level": "ERROR", "message": "Payment processed successfully", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:07:38", "level": "WARN", "message": "Low inventory alert", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:07:39", "level": "INFO", "message": "Email notification sent", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:07:40", "level": "INFO", "message": "DB failed to connect", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:07:41", "level": "INFO", "message": "Order dispatched", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:07:42", "level": "ERROR", "message": "User registration completed", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:07:43", "level": "ERROR", "message": "DB failed to connect", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:07:44", "level": "INFO", "message": "Email notification sent", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:07:45", "level": "WARN", "message": "User registration completed", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:07:46", "level": "WARN", "message": "Order dispatched", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:07:47", "level": "INFO", "message": "Timeout while calling API", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:07:48", "level": "ERROR", "message": "Low inventory alert", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:07:49", "level": "INFO", "message": "Email notification sent", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:07:50", "level": "INFO", "message": "Low inventory alert", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:07:51", "level": "INFO", "message": "Invalid user token", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:07:52", "level": "ERROR", "message": "Email notification sent", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:07:53", "level": "INFO", "message": "Cache miss for key: user_123", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:07:54", "level": "INFO", "message": "User registration completed", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:07:55", "level": "INFO", "message": "Timeout while calling API", "service": "UserService"}
+{"timestamp": "2025-10-13 20:07:56", "level": "INFO", "message": "Cache miss for key: user_123", "service": "UserService"}
+{"timestamp": "2025-10-13 20:07:57", "level": "INFO", "message": "Low inventory alert", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:07:58", "level": "INFO", "message": "Cache miss for key: user_123", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:07:59", "level": "WARN", "message": "User logged in successfully", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:08:00", "level": "ERROR", "message": "Low inventory alert", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:08:01", "level": "ERROR", "message": "User registration completed", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:08:02", "level": "WARN", "message": "Payment processed successfully", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:08:03", "level": "INFO", "message": "Cache miss for key: user_123", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:08:04", "level": "WARN", "message": "User registration completed", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:08:05", "level": "INFO", "message": "User logged in successfully", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:08:06", "level": "INFO", "message": "User registration completed", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:08:07", "level": "INFO", "message": "Payment processed successfully", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:08:08", "level": "INFO", "message": "User logged in successfully", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:08:09", "level": "ERROR", "message": "Timeout while calling API", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:08:10", "level": "INFO", "message": "Email notification sent", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:08:11", "level": "INFO", "message": "Timeout while calling API", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:08:12", "level": "INFO", "message": "Invalid user token", "service": "UserService"}
+{"timestamp": "2025-10-13 20:08:13", "level": "INFO", "message": "Payment processed successfully", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:08:14", "level": "DEBUG", "message": "Payment processed successfully", "service": "UserService"}
+{"timestamp": "2025-10-13 20:08:15", "level": "ERROR", "message": "DB failed to connect", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:08:16", "level": "INFO", "message": "Email notification sent", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:08:17", "level": "WARN", "message": "Email notification sent", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:08:18", "level": "WARN", "message": "Low inventory alert", "service": "UserService"}
+{"timestamp": "2025-10-13 20:08:19", "level": "ERROR", "message": "Order dispatched", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:08:20", "level": "ERROR", "message": "DB failed to connect", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:08:21", "level": "INFO", "message": "Payment processed successfully", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:08:22", "level": "DEBUG", "message": "Payment processed successfully", "service": "UserService"}
+{"timestamp": "2025-10-13 20:08:23", "level": "INFO", "message": "Low inventory alert", "service": "UserService"}
+{"timestamp": "2025-10-13 20:08:24", "level": "INFO", "message": "Invalid user token", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:08:25", "level": "WARN", "message": "Payment processed successfully", "service": "UserService"}
+{"timestamp": "2025-10-13 20:08:26", "level": "WARN", "message": "Timeout while calling API", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:08:27", "level": "INFO", "message": "User registration completed", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:08:28", "level": "ERROR", "message": "Timeout while calling API", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:08:29", "level": "INFO", "message": "Email notification sent", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:08:30", "level": "INFO", "message": "Low inventory alert", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:08:31", "level": "WARN", "message": "Low inventory alert", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:08:32", "level": "ERROR", "message": "User logged in successfully", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:08:33", "level": "ERROR", "message": "Payment processed successfully", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:08:34", "level": "WARN", "message": "User registration completed", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:08:35", "level": "INFO", "message": "Invalid user token", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:08:36", "level": "INFO", "message": "Email notification sent", "service": "UserService"}
+{"timestamp": "2025-10-13 20:08:37", "level": "ERROR", "message": "User logged in successfully", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:08:38", "level": "INFO", "message": "Cache miss for key: user_123", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:08:39", "level": "WARN", "message": "DB failed to connect", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:08:40", "level": "DEBUG", "message": "Payment processed successfully", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:08:41", "level": "INFO", "message": "Order dispatched", "service": "UserService"}
+{"timestamp": "2025-10-13 20:08:42", "level": "INFO", "message": "User logged in successfully", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:08:43", "level": "INFO", "message": "Invalid user token", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:08:44", "level": "INFO", "message": "User registration completed", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:08:45", "level": "INFO", "message": "User logged in successfully", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:08:46", "level": "INFO", "message": "Timeout while calling API", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:08:47", "level": "INFO", "message": "Order dispatched", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:08:48", "level": "INFO", "message": "Timeout while calling API", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:08:49", "level": "INFO", "message": "User logged in successfully", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:08:50", "level": "INFO", "message": "User logged in successfully", "service": "UserService"}
+{"timestamp": "2025-10-13 20:08:51", "level": "INFO", "message": "DB failed to connect", "service": "UserService"}
+{"timestamp": "2025-10-13 20:08:52", "level": "WARN", "message": "Invalid user token", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:08:53", "level": "INFO", "message": "Payment processed successfully", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:08:54", "level": "INFO", "message": "User logged in successfully", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:08:55", "level": "INFO", "message": "Order dispatched", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:08:56", "level": "INFO", "message": "Payment processed successfully", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:08:57", "level": "INFO", "message": "Cache miss for key: user_123", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:08:58", "level": "INFO", "message": "User logged in successfully", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:08:59", "level": "ERROR", "message": "DB failed to connect", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:09:00", "level": "WARN", "message": "Timeout while calling API", "service": "UserService"}
+{"timestamp": "2025-10-13 20:09:01", "level": "DEBUG", "message": "User logged in successfully", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:09:02", "level": "INFO", "message": "Order dispatched", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:09:03", "level": "INFO", "message": "DB failed to connect", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:09:04", "level": "INFO", "message": "User logged in successfully", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:09:05", "level": "ERROR", "message": "Low inventory alert", "service": "UserService"}
+{"timestamp": "2025-10-13 20:09:06", "level": "INFO", "message": "Payment processed successfully", "service": "UserService"}
+{"timestamp": "2025-10-13 20:09:07", "level": "WARN", "message": "Low inventory alert", "service": "UserService"}
+{"timestamp": "2025-10-13 20:09:08", "level": "WARN", "message": "Timeout while calling API", "service": "UserService"}
+{"timestamp": "2025-10-13 20:09:09", "level": "ERROR", "message": "User logged in successfully", "service": "UserService"}
+{"timestamp": "2025-10-13 20:09:10", "level": "INFO", "message": "Timeout while calling API", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:09:11", "level": "INFO", "message": "Order dispatched", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:09:12", "level": "INFO", "message": "Email notification sent", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:09:13", "level": "WARN", "message": "Timeout while calling API", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:09:14", "level": "WARN", "message": "Order dispatched", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:09:15", "level": "WARN", "message": "Low inventory alert", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:09:16", "level": "INFO", "message": "DB failed to connect", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:09:17", "level": "WARN", "message": "Low inventory alert", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:09:18", "level": "INFO", "message": "Email notification sent", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:09:19", "level": "INFO", "message": "Timeout while calling API", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:09:20", "level": "INFO", "message": "Low inventory alert", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:09:21", "level": "INFO", "message": "Low inventory alert", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:09:22", "level": "INFO", "message": "User registration completed", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:09:23", "level": "WARN", "message": "Order dispatched", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:09:24", "level": "INFO", "message": "Payment processed successfully", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:09:25", "level": "INFO", "message": "Invalid user token", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:09:26", "level": "INFO", "message": "DB failed to connect", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:09:27", "level": "INFO", "message": "Timeout while calling API", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:09:28", "level": "DEBUG", "message": "Timeout while calling API", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:09:29", "level": "INFO", "message": "Cache miss for key: user_123", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:09:30", "level": "WARN", "message": "Cache miss for key: user_123", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:09:31", "level": "INFO", "message": "User registration completed", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:09:32", "level": "INFO", "message": "Email notification sent", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:09:33", "level": "WARN", "message": "Low inventory alert", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:09:34", "level": "INFO", "message": "Payment processed successfully", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:09:35", "level": "ERROR", "message": "DB failed to connect", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:09:36", "level": "INFO", "message": "Order dispatched", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:09:37", "level": "INFO", "message": "Payment processed successfully", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:09:38", "level": "INFO", "message": "User registration completed", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:09:39", "level": "INFO", "message": "Cache miss for key: user_123", "service": "UserService"}
+{"timestamp": "2025-10-13 20:09:40", "level": "INFO", "message": "User registration completed", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:09:41", "level": "INFO", "message": "Payment processed successfully", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:09:42", "level": "INFO", "message": "Email notification sent", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:09:43", "level": "WARN", "message": "Low inventory alert", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:09:44", "level": "DEBUG", "message": "Order dispatched", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:09:45", "level": "WARN", "message": "Payment processed successfully", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:09:46", "level": "INFO", "message": "User logged in successfully", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:09:47", "level": "ERROR", "message": "Invalid user token", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:09:48", "level": "INFO", "message": "Email notification sent", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:09:49", "level": "INFO", "message": "Cache miss for key: user_123", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:09:50", "level": "INFO", "message": "Payment processed successfully", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:09:51", "level": "INFO", "message": "Payment processed successfully", "service": "UserService"}
+{"timestamp": "2025-10-13 20:09:52", "level": "ERROR", "message": "Cache miss for key: user_123", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:09:53", "level": "INFO", "message": "Cache miss for key: user_123", "service": "UserService"}
+{"timestamp": "2025-10-13 20:09:54", "level": "INFO", "message": "Cache miss for key: user_123", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:09:55", "level": "INFO", "message": "Timeout while calling API", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:09:56", "level": "ERROR", "message": "User logged in successfully", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:09:57", "level": "INFO", "message": "Low inventory alert", "service": "UserService"}
+{"timestamp": "2025-10-13 20:09:58", "level": "INFO", "message": "User logged in successfully", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:09:59", "level": "ERROR", "message": "Email notification sent", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:10:00", "level": "INFO", "message": "Email notification sent", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:10:01", "level": "INFO", "message": "User registration completed", "service": "UserService"}
+{"timestamp": "2025-10-13 20:10:02", "level": "ERROR", "message": "User registration completed", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:10:03", "level": "INFO", "message": "Payment processed successfully", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:10:04", "level": "INFO", "message": "Order dispatched", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:10:05", "level": "INFO", "message": "Invalid user token", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:10:06", "level": "INFO", "message": "Cache miss for key: user_123", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:10:07", "level": "ERROR", "message": "DB failed to connect", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:10:08", "level": "DEBUG", "message": "User logged in successfully", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:10:09", "level": "INFO", "message": "Cache miss for key: user_123", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:10:10", "level": "INFO", "message": "Low inventory alert", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:10:11", "level": "INFO", "message": "DB failed to connect", "service": "UserService"}
+{"timestamp": "2025-10-13 20:10:12", "level": "INFO", "message": "Invalid user token", "service": "UserService"}
+{"timestamp": "2025-10-13 20:10:13", "level": "WARN", "message": "Cache miss for key: user_123", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:10:14", "level": "INFO", "message": "Cache miss for key: user_123", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:10:15", "level": "INFO", "message": "Email notification sent", "service": "UserService"}
+{"timestamp": "2025-10-13 20:10:16", "level": "INFO", "message": "Invalid user token", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:10:17", "level": "INFO", "message": "Low inventory alert", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:10:18", "level": "ERROR", "message": "Invalid user token", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:10:19", "level": "ERROR", "message": "Cache miss for key: user_123", "service": "UserService"}
+{"timestamp": "2025-10-13 20:10:20", "level": "ERROR", "message": "DB failed to connect", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:10:21", "level": "INFO", "message": "User logged in successfully", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:10:22", "level": "WARN", "message": "Invalid user token", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:10:23", "level": "DEBUG", "message": "Low inventory alert", "service": "UserService"}
+{"timestamp": "2025-10-13 20:10:24", "level": "INFO", "message": "Payment processed successfully", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:10:25", "level": "INFO", "message": "Payment processed successfully", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:10:26", "level": "INFO", "message": "Invalid user token", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:10:27", "level": "WARN", "message": "Low inventory alert", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:10:28", "level": "WARN", "message": "User logged in successfully", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:10:29", "level": "INFO", "message": "Email notification sent", "service": "UserService"}
+{"timestamp": "2025-10-13 20:10:30", "level": "INFO", "message": "User logged in successfully", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:10:31", "level": "WARN", "message": "Payment processed successfully", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:10:32", "level": "ERROR", "message": "DB failed to connect", "service": "UserService"}
+{"timestamp": "2025-10-13 20:10:33", "level": "WARN", "message": "Low inventory alert", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:10:34", "level": "WARN", "message": "DB failed to connect", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:10:35", "level": "INFO", "message": "Order dispatched", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:10:36", "level": "INFO", "message": "Invalid user token", "service": "UserService"}
+{"timestamp": "2025-10-13 20:10:37", "level": "INFO", "message": "Invalid user token", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:10:38", "level": "WARN", "message": "Cache miss for key: user_123", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:10:39", "level": "INFO", "message": "Payment processed successfully", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:10:40", "level": "WARN", "message": "DB failed to connect", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:10:41", "level": "ERROR", "message": "Email notification sent", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:10:42", "level": "INFO", "message": "User logged in successfully", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:10:43", "level": "WARN", "message": "DB failed to connect", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:10:44", "level": "ERROR", "message": "DB failed to connect", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:10:45", "level": "INFO", "message": "DB failed to connect", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:10:46", "level": "WARN", "message": "Payment processed successfully", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:10:47", "level": "DEBUG", "message": "Low inventory alert", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:10:48", "level": "ERROR", "message": "Cache miss for key: user_123", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:10:49", "level": "INFO", "message": "User logged in successfully", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:10:50", "level": "INFO", "message": "Timeout while calling API", "service": "UserService"}
+{"timestamp": "2025-10-13 20:10:51", "level": "INFO", "message": "Invalid user token", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:10:52", "level": "INFO", "message": "Timeout while calling API", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:10:53", "level": "ERROR", "message": "Low inventory alert", "service": "UserService"}
+{"timestamp": "2025-10-13 20:10:54", "level": "INFO", "message": "Invalid user token", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:10:55", "level": "WARN", "message": "Timeout while calling API", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:10:56", "level": "WARN", "message": "Email notification sent", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:10:57", "level": "INFO", "message": "Payment processed successfully", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:10:58", "level": "WARN", "message": "Email notification sent", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:10:59", "level": "INFO", "message": "Timeout while calling API", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:11:00", "level": "DEBUG", "message": "User logged in successfully", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:11:01", "level": "INFO", "message": "User logged in successfully", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:11:02", "level": "WARN", "message": "Payment processed successfully", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:11:03", "level": "INFO", "message": "User logged in successfully", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:11:04", "level": "INFO", "message": "Timeout while calling API", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:11:05", "level": "INFO", "message": "Timeout while calling API", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:11:06", "level": "WARN", "message": "Invalid user token", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:11:07", "level": "DEBUG", "message": "User logged in successfully", "service": "UserService"}
+{"timestamp": "2025-10-13 20:11:08", "level": "WARN", "message": "User logged in successfully", "service": "UserService"}
+{"timestamp": "2025-10-13 20:11:09", "level": "INFO", "message": "User logged in successfully", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:11:10", "level": "INFO", "message": "Low inventory alert", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:11:11", "level": "INFO", "message": "User registration completed", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:11:12", "level": "INFO", "message": "Timeout while calling API", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:11:13", "level": "INFO", "message": "DB failed to connect", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:11:14", "level": "INFO", "message": "Order dispatched", "service": "UserService"}
+{"timestamp": "2025-10-13 20:11:15", "level": "INFO", "message": "Low inventory alert", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:11:16", "level": "WARN", "message": "Email notification sent", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:11:17", "level": "INFO", "message": "Email notification sent", "service": "UserService"}
+{"timestamp": "2025-10-13 20:11:18", "level": "INFO", "message": "Order dispatched", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:11:19", "level": "ERROR", "message": "User registration completed", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:11:20", "level": "WARN", "message": "Email notification sent", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:11:21", "level": "INFO", "message": "Timeout while calling API", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:11:22", "level": "INFO", "message": "Invalid user token", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:11:23", "level": "ERROR", "message": "Email notification sent", "service": "UserService"}
+{"timestamp": "2025-10-13 20:11:24", "level": "DEBUG", "message": "User logged in successfully", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:11:25", "level": "ERROR", "message": "User logged in successfully", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:11:26", "level": "INFO", "message": "Invalid user token", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:11:27", "level": "INFO", "message": "Low inventory alert", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:11:28", "level": "INFO", "message": "DB failed to connect", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:11:29", "level": "INFO", "message": "Invalid user token", "service": "UserService"}
+{"timestamp": "2025-10-13 20:11:30", "level": "INFO", "message": "User logged in successfully", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:11:31", "level": "INFO", "message": "User registration completed", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:11:32", "level": "INFO", "message": "Timeout while calling API", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:11:33", "level": "WARN", "message": "Invalid user token", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:11:34", "level": "INFO", "message": "Email notification sent", "service": "UserService"}
+{"timestamp": "2025-10-13 20:11:35", "level": "INFO", "message": "Payment processed successfully", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:11:36", "level": "INFO", "message": "Invalid user token", "service": "UserService"}
+{"timestamp": "2025-10-13 20:11:37", "level": "INFO", "message": "Cache miss for key: user_123", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:11:38", "level": "ERROR", "message": "Timeout while calling API", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:11:39", "level": "ERROR", "message": "Cache miss for key: user_123", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:11:40", "level": "INFO", "message": "Email notification sent", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:11:41", "level": "INFO", "message": "User registration completed", "service": "UserService"}
+{"timestamp": "2025-10-13 20:11:42", "level": "INFO", "message": "User registration completed", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:11:43", "level": "WARN", "message": "Email notification sent", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:11:44", "level": "ERROR", "message": "Invalid user token", "service": "UserService"}
+{"timestamp": "2025-10-13 20:11:45", "level": "INFO", "message": "Timeout while calling API", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:11:46", "level": "INFO", "message": "Low inventory alert", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:11:47", "level": "INFO", "message": "Timeout while calling API", "service": "UserService"}
+{"timestamp": "2025-10-13 20:11:48", "level": "INFO", "message": "DB failed to connect", "service": "UserService"}
+{"timestamp": "2025-10-13 20:11:49", "level": "DEBUG", "message": "DB failed to connect", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:11:50", "level": "WARN", "message": "Cache miss for key: user_123", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:11:51", "level": "ERROR", "message": "Invalid user token", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:11:52", "level": "INFO", "message": "Payment processed successfully", "service": "UserService"}
+{"timestamp": "2025-10-13 20:11:53", "level": "INFO", "message": "Order dispatched", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:11:54", "level": "INFO", "message": "Payment processed successfully", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:11:55", "level": "INFO", "message": "Invalid user token", "service": "UserService"}
+{"timestamp": "2025-10-13 20:11:56", "level": "INFO", "message": "Timeout while calling API", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:11:57", "level": "INFO", "message": "DB failed to connect", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:11:58", "level": "INFO", "message": "User registration completed", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:11:59", "level": "INFO", "message": "Payment processed successfully", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:12:00", "level": "INFO", "message": "Payment processed successfully", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:12:01", "level": "INFO", "message": "Invalid user token", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:12:02", "level": "ERROR", "message": "Order dispatched", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:12:03", "level": "INFO", "message": "User registration completed", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:12:04", "level": "INFO", "message": "Cache miss for key: user_123", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:12:05", "level": "INFO", "message": "Timeout while calling API", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:12:06", "level": "INFO", "message": "Email notification sent", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:12:07", "level": "WARN", "message": "Low inventory alert", "service": "UserService"}
+{"timestamp": "2025-10-13 20:12:08", "level": "INFO", "message": "User registration completed", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:12:09", "level": "INFO", "message": "DB failed to connect", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:12:10", "level": "INFO", "message": "Invalid user token", "service": "UserService"}
+{"timestamp": "2025-10-13 20:12:11", "level": "WARN", "message": "User registration completed", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:12:12", "level": "INFO", "message": "Invalid user token", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:12:13", "level": "INFO", "message": "Cache miss for key: user_123", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:12:14", "level": "WARN", "message": "Email notification sent", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:12:15", "level": "ERROR", "message": "Order dispatched", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:12:16", "level": "INFO", "message": "Timeout while calling API", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:12:17", "level": "INFO", "message": "Payment processed successfully", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:12:18", "level": "INFO", "message": "DB failed to connect", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:12:19", "level": "ERROR", "message": "User logged in successfully", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:12:20", "level": "INFO", "message": "Email notification sent", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:12:21", "level": "INFO", "message": "Payment processed successfully", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:12:22", "level": "INFO", "message": "Timeout while calling API", "service": "UserService"}
+{"timestamp": "2025-10-13 20:12:23", "level": "INFO", "message": "Order dispatched", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:12:24", "level": "DEBUG", "message": "DB failed to connect", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:12:25", "level": "INFO", "message": "User logged in successfully", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:12:26", "level": "WARN", "message": "Email notification sent", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:12:27", "level": "ERROR", "message": "Order dispatched", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:12:28", "level": "INFO", "message": "Email notification sent", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:12:29", "level": "WARN", "message": "Cache miss for key: user_123", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:12:30", "level": "INFO", "message": "User registration completed", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:12:31", "level": "WARN", "message": "Cache miss for key: user_123", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:12:32", "level": "INFO", "message": "Order dispatched", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:12:33", "level": "INFO", "message": "User logged in successfully", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:12:34", "level": "INFO", "message": "Cache miss for key: user_123", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:12:35", "level": "INFO", "message": "Low inventory alert", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:12:36", "level": "INFO", "message": "User logged in successfully", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:12:37", "level": "WARN", "message": "User logged in successfully", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:12:38", "level": "ERROR", "message": "Invalid user token", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:12:39", "level": "INFO", "message": "Order dispatched", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:12:40", "level": "INFO", "message": "Cache miss for key: user_123", "service": "UserService"}
+{"timestamp": "2025-10-13 20:12:41", "level": "WARN", "message": "Email notification sent", "service": "UserService"}
+{"timestamp": "2025-10-13 20:12:42", "level": "WARN", "message": "Order dispatched", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:12:43", "level": "INFO", "message": "Invalid user token", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:12:44", "level": "INFO", "message": "User logged in successfully", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:12:45", "level": "INFO", "message": "User registration completed", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:12:46", "level": "INFO", "message": "User registration completed", "service": "UserService"}
+{"timestamp": "2025-10-13 20:12:47", "level": "ERROR", "message": "Low inventory alert", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:12:48", "level": "INFO", "message": "Timeout while calling API", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:12:49", "level": "INFO", "message": "Cache miss for key: user_123", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:12:50", "level": "INFO", "message": "DB failed to connect", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:12:51", "level": "INFO", "message": "Low inventory alert", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:12:52", "level": "INFO", "message": "Timeout while calling API", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:12:53", "level": "WARN", "message": "Order dispatched", "service": "UserService"}
+{"timestamp": "2025-10-13 20:12:54", "level": "WARN", "message": "Payment processed successfully", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:12:55", "level": "INFO", "message": "DB failed to connect", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:12:56", "level": "INFO", "message": "Payment processed successfully", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:12:57", "level": "WARN", "message": "Order dispatched", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:12:58", "level": "INFO", "message": "Payment processed successfully", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:12:59", "level": "INFO", "message": "Invalid user token", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:13:00", "level": "WARN", "message": "Timeout while calling API", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:13:01", "level": "ERROR", "message": "Order dispatched", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:13:02", "level": "INFO", "message": "User registration completed", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:13:03", "level": "INFO", "message": "DB failed to connect", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:13:04", "level": "ERROR", "message": "Email notification sent", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:13:05", "level": "INFO", "message": "Cache miss for key: user_123", "service": "UserService"}
+{"timestamp": "2025-10-13 20:13:06", "level": "INFO", "message": "Invalid user token", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:13:07", "level": "INFO", "message": "User registration completed", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:13:08", "level": "WARN", "message": "Order dispatched", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:13:09", "level": "INFO", "message": "User registration completed", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:13:10", "level": "INFO", "message": "Low inventory alert", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:13:11", "level": "INFO", "message": "Payment processed successfully", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:13:12", "level": "WARN", "message": "User logged in successfully", "service": "UserService"}
+{"timestamp": "2025-10-13 20:13:13", "level": "WARN", "message": "Email notification sent", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:13:14", "level": "INFO", "message": "Order dispatched", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:13:15", "level": "INFO", "message": "Cache miss for key: user_123", "service": "UserService"}
+{"timestamp": "2025-10-13 20:13:16", "level": "INFO", "message": "Invalid user token", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:13:17", "level": "INFO", "message": "Email notification sent", "service": "UserService"}
+{"timestamp": "2025-10-13 20:13:18", "level": "INFO", "message": "Invalid user token", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:13:19", "level": "INFO", "message": "Order dispatched", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:13:20", "level": "WARN", "message": "Order dispatched", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:13:21", "level": "INFO", "message": "DB failed to connect", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:13:22", "level": "INFO", "message": "Order dispatched", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:13:23", "level": "INFO", "message": "DB failed to connect", "service": "UserService"}
+{"timestamp": "2025-10-13 20:13:24", "level": "INFO", "message": "Low inventory alert", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:13:25", "level": "INFO", "message": "Cache miss for key: user_123", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:13:26", "level": "INFO", "message": "User registration completed", "service": "UserService"}
+{"timestamp": "2025-10-13 20:13:27", "level": "INFO", "message": "Email notification sent", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:13:28", "level": "INFO", "message": "User registration completed", "service": "UserService"}
+{"timestamp": "2025-10-13 20:13:29", "level": "INFO", "message": "Timeout while calling API", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:13:30", "level": "INFO", "message": "User registration completed", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:13:31", "level": "INFO", "message": "Cache miss for key: user_123", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:13:32", "level": "INFO", "message": "Order dispatched", "service": "UserService"}
+{"timestamp": "2025-10-13 20:13:33", "level": "WARN", "message": "Order dispatched", "service": "UserService"}
+{"timestamp": "2025-10-13 20:13:34", "level": "ERROR", "message": "Payment processed successfully", "service": "UserService"}
+{"timestamp": "2025-10-13 20:13:35", "level": "INFO", "message": "Email notification sent", "service": "UserService"}
+{"timestamp": "2025-10-13 20:13:36", "level": "INFO", "message": "Invalid user token", "service": "UserService"}
+{"timestamp": "2025-10-13 20:13:37", "level": "INFO", "message": "User logged in successfully", "service": "UserService"}
+{"timestamp": "2025-10-13 20:13:38", "level": "ERROR", "message": "DB failed to connect", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:13:39", "level": "INFO", "message": "Order dispatched", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:13:40", "level": "INFO", "message": "Invalid user token", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:13:41", "level": "INFO", "message": "Invalid user token", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:13:42", "level": "INFO", "message": "Email notification sent", "service": "UserService"}
+{"timestamp": "2025-10-13 20:13:43", "level": "INFO", "message": "Cache miss for key: user_123", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:13:44", "level": "INFO", "message": "User registration completed", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:13:45", "level": "INFO", "message": "Email notification sent", "service": "UserService"}
+{"timestamp": "2025-10-13 20:13:46", "level": "INFO", "message": "Order dispatched", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:13:47", "level": "INFO", "message": "Order dispatched", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:13:48", "level": "WARN", "message": "Timeout while calling API", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:13:49", "level": "ERROR", "message": "Invalid user token", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:13:50", "level": "INFO", "message": "Low inventory alert", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:13:51", "level": "INFO", "message": "Invalid user token", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:13:52", "level": "INFO", "message": "Order dispatched", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:13:53", "level": "DEBUG", "message": "Invalid user token", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:13:54", "level": "ERROR", "message": "Order dispatched", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:13:55", "level": "INFO", "message": "Cache miss for key: user_123", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:13:56", "level": "WARN", "message": "User logged in successfully", "service": "UserService"}
+{"timestamp": "2025-10-13 20:13:57", "level": "INFO", "message": "User registration completed", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:13:58", "level": "INFO", "message": "Email notification sent", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:13:59", "level": "INFO", "message": "DB failed to connect", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:14:00", "level": "WARN", "message": "Timeout while calling API", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:14:01", "level": "WARN", "message": "Order dispatched", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:14:02", "level": "WARN", "message": "Low inventory alert", "service": "UserService"}
+{"timestamp": "2025-10-13 20:14:03", "level": "DEBUG", "message": "Low inventory alert", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:14:04", "level": "INFO", "message": "Order dispatched", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:14:05", "level": "INFO", "message": "Email notification sent", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:14:06", "level": "INFO", "message": "User registration completed", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:14:07", "level": "WARN", "message": "Invalid user token", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:14:08", "level": "INFO", "message": "Invalid user token", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:14:09", "level": "INFO", "message": "Email notification sent", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:14:10", "level": "INFO", "message": "User logged in successfully", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:14:11", "level": "INFO", "message": "Email notification sent", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:14:12", "level": "INFO", "message": "Low inventory alert", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:14:13", "level": "ERROR", "message": "Order dispatched", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:14:14", "level": "WARN", "message": "Email notification sent", "service": "UserService"}
+{"timestamp": "2025-10-13 20:14:15", "level": "INFO", "message": "Invalid user token", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:14:16", "level": "INFO", "message": "Cache miss for key: user_123", "service": "UserService"}
+{"timestamp": "2025-10-13 20:14:17", "level": "INFO", "message": "Order dispatched", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:14:18", "level": "ERROR", "message": "Low inventory alert", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:14:19", "level": "DEBUG", "message": "User registration completed", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:14:20", "level": "ERROR", "message": "Cache miss for key: user_123", "service": "UserService"}
+{"timestamp": "2025-10-13 20:14:21", "level": "INFO", "message": "User registration completed", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:14:22", "level": "INFO", "message": "Payment processed successfully", "service": "UserService"}
+{"timestamp": "2025-10-13 20:14:23", "level": "WARN", "message": "Email notification sent", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:14:24", "level": "INFO", "message": "Invalid user token", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:14:25", "level": "WARN", "message": "Order dispatched", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:14:26", "level": "WARN", "message": "Cache miss for key: user_123", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:14:27", "level": "INFO", "message": "Email notification sent", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:14:28", "level": "INFO", "message": "DB failed to connect", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:14:29", "level": "WARN", "message": "Payment processed successfully", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:14:30", "level": "WARN", "message": "User registration completed", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:14:31", "level": "INFO", "message": "Timeout while calling API", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:14:32", "level": "INFO", "message": "Order dispatched", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:14:33", "level": "INFO", "message": "Cache miss for key: user_123", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:14:34", "level": "WARN", "message": "User registration completed", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:14:35", "level": "WARN", "message": "Email notification sent", "service": "UserService"}
+{"timestamp": "2025-10-13 20:14:36", "level": "ERROR", "message": "User registration completed", "service": "UserService"}
+{"timestamp": "2025-10-13 20:14:37", "level": "ERROR", "message": "Low inventory alert", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:14:38", "level": "WARN", "message": "Invalid user token", "service": "UserService"}
+{"timestamp": "2025-10-13 20:14:39", "level": "WARN", "message": "Order dispatched", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:14:40", "level": "WARN", "message": "Payment processed successfully", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:14:41", "level": "WARN", "message": "Low inventory alert", "service": "UserService"}
+{"timestamp": "2025-10-13 20:14:42", "level": "WARN", "message": "Email notification sent", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:14:43", "level": "INFO", "message": "Low inventory alert", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:14:44", "level": "WARN", "message": "Low inventory alert", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:14:45", "level": "WARN", "message": "Order dispatched", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:14:46", "level": "ERROR", "message": "User logged in successfully", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:14:47", "level": "INFO", "message": "Email notification sent", "service": "UserService"}
+{"timestamp": "2025-10-13 20:14:48", "level": "WARN", "message": "DB failed to connect", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:14:49", "level": "WARN", "message": "User logged in successfully", "service": "UserService"}
+{"timestamp": "2025-10-13 20:14:50", "level": "INFO", "message": "Cache miss for key: user_123", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:14:51", "level": "WARN", "message": "Invalid user token", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:14:52", "level": "INFO", "message": "Invalid user token", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:14:53", "level": "INFO", "message": "Low inventory alert", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:14:54", "level": "ERROR", "message": "User registration completed", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:14:55", "level": "ERROR", "message": "Timeout while calling API", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:14:56", "level": "INFO", "message": "Email notification sent", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:14:57", "level": "ERROR", "message": "Cache miss for key: user_123", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:14:58", "level": "INFO", "message": "Cache miss for key: user_123", "service": "UserService"}
+{"timestamp": "2025-10-13 20:14:59", "level": "WARN", "message": "User registration completed", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:15:00", "level": "INFO", "message": "Order dispatched", "service": "UserService"}
+{"timestamp": "2025-10-13 20:15:01", "level": "INFO", "message": "Invalid user token", "service": "UserService"}
+{"timestamp": "2025-10-13 20:15:02", "level": "ERROR", "message": "Cache miss for key: user_123", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:15:03", "level": "WARN", "message": "DB failed to connect", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:15:04", "level": "INFO", "message": "Email notification sent", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:15:05", "level": "DEBUG", "message": "Order dispatched", "service": "UserService"}
+{"timestamp": "2025-10-13 20:15:06", "level": "INFO", "message": "Timeout while calling API", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:15:07", "level": "INFO", "message": "DB failed to connect", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:15:08", "level": "INFO", "message": "Invalid user token", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:15:09", "level": "DEBUG", "message": "User registration completed", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:15:10", "level": "INFO", "message": "DB failed to connect", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:15:11", "level": "INFO", "message": "Payment processed successfully", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:15:12", "level": "WARN", "message": "User logged in successfully", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:15:13", "level": "ERROR", "message": "Cache miss for key: user_123", "service": "UserService"}
+{"timestamp": "2025-10-13 20:15:14", "level": "INFO", "message": "Order dispatched", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:15:15", "level": "INFO", "message": "Payment processed successfully", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:15:16", "level": "INFO", "message": "User logged in successfully", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:15:17", "level": "INFO", "message": "Timeout while calling API", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:15:18", "level": "WARN", "message": "Invalid user token", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:15:19", "level": "INFO", "message": "Low inventory alert", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:15:20", "level": "ERROR", "message": "Cache miss for key: user_123", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:15:21", "level": "INFO", "message": "Email notification sent", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:15:22", "level": "INFO", "message": "Timeout while calling API", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:15:23", "level": "WARN", "message": "User logged in successfully", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:15:24", "level": "INFO", "message": "Order dispatched", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:15:25", "level": "INFO", "message": "Order dispatched", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:15:26", "level": "INFO", "message": "User registration completed", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:15:27", "level": "INFO", "message": "User registration completed", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:15:28", "level": "ERROR", "message": "DB failed to connect", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:15:29", "level": "INFO", "message": "User logged in successfully", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:15:30", "level": "ERROR", "message": "DB failed to connect", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:15:31", "level": "ERROR", "message": "Invalid user token", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:15:32", "level": "WARN", "message": "User logged in successfully", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:15:33", "level": "INFO", "message": "User logged in successfully", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:15:34", "level": "WARN", "message": "Invalid user token", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:15:35", "level": "WARN", "message": "Payment processed successfully", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:15:36", "level": "INFO", "message": "Low inventory alert", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:15:37", "level": "INFO", "message": "Low inventory alert", "service": "UserService"}
+{"timestamp": "2025-10-13 20:15:38", "level": "INFO", "message": "Invalid user token", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:15:39", "level": "INFO", "message": "Order dispatched", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:15:40", "level": "DEBUG", "message": "Cache miss for key: user_123", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:15:41", "level": "ERROR", "message": "Low inventory alert", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:15:42", "level": "WARN", "message": "Cache miss for key: user_123", "service": "UserService"}
+{"timestamp": "2025-10-13 20:15:43", "level": "ERROR", "message": "Payment processed successfully", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:15:44", "level": "WARN", "message": "Cache miss for key: user_123", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:15:45", "level": "INFO", "message": "Cache miss for key: user_123", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:15:46", "level": "INFO", "message": "Invalid user token", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:15:47", "level": "ERROR", "message": "User registration completed", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:15:48", "level": "ERROR", "message": "User logged in successfully", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:15:49", "level": "ERROR", "message": "Payment processed successfully", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:15:50", "level": "INFO", "message": "Low inventory alert", "service": "UserService"}
+{"timestamp": "2025-10-13 20:15:51", "level": "INFO", "message": "Email notification sent", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:15:52", "level": "ERROR", "message": "User registration completed", "service": "UserService"}
+{"timestamp": "2025-10-13 20:15:53", "level": "ERROR", "message": "Invalid user token", "service": "UserService"}
+{"timestamp": "2025-10-13 20:15:54", "level": "DEBUG", "message": "User logged in successfully", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:15:55", "level": "INFO", "message": "Cache miss for key: user_123", "service": "UserService"}
+{"timestamp": "2025-10-13 20:15:56", "level": "WARN", "message": "Payment processed successfully", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:15:57", "level": "ERROR", "message": "Order dispatched", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:15:58", "level": "INFO", "message": "Payment processed successfully", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:15:59", "level": "WARN", "message": "User logged in successfully", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:16:00", "level": "INFO", "message": "Order dispatched", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:16:01", "level": "WARN", "message": "User logged in successfully", "service": "UserService"}
+{"timestamp": "2025-10-13 20:16:02", "level": "INFO", "message": "Cache miss for key: user_123", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:16:03", "level": "ERROR", "message": "Order dispatched", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:16:04", "level": "INFO", "message": "DB failed to connect", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:16:05", "level": "INFO", "message": "Order dispatched", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:16:06", "level": "INFO", "message": "Cache miss for key: user_123", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:16:07", "level": "INFO", "message": "Low inventory alert", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:16:08", "level": "INFO", "message": "Low inventory alert", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:16:09", "level": "WARN", "message": "User registration completed", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:16:10", "level": "INFO", "message": "Order dispatched", "service": "UserService"}
+{"timestamp": "2025-10-13 20:16:11", "level": "INFO", "message": "DB failed to connect", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:16:12", "level": "INFO", "message": "Invalid user token", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:16:13", "level": "WARN", "message": "User logged in successfully", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:16:14", "level": "INFO", "message": "User logged in successfully", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:16:15", "level": "INFO", "message": "Invalid user token", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:16:16", "level": "INFO", "message": "User registration completed", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:16:17", "level": "WARN", "message": "User registration completed", "service": "UserService"}
+{"timestamp": "2025-10-13 20:16:18", "level": "INFO", "message": "Invalid user token", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:16:19", "level": "INFO", "message": "User registration completed", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:16:20", "level": "WARN", "message": "Invalid user token", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:16:21", "level": "INFO", "message": "User logged in successfully", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:16:22", "level": "INFO", "message": "Low inventory alert", "service": "UserService"}
+{"timestamp": "2025-10-13 20:16:23", "level": "ERROR", "message": "Payment processed successfully", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:16:24", "level": "INFO", "message": "Order dispatched", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:16:25", "level": "INFO", "message": "Order dispatched", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:16:26", "level": "ERROR", "message": "Invalid user token", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:16:27", "level": "INFO", "message": "Low inventory alert", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:16:28", "level": "WARN", "message": "Order dispatched", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:16:29", "level": "ERROR", "message": "Email notification sent", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:16:30", "level": "WARN", "message": "Low inventory alert", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:16:31", "level": "ERROR", "message": "Invalid user token", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:16:32", "level": "INFO", "message": "User logged in successfully", "service": "UserService"}
+{"timestamp": "2025-10-13 20:16:33", "level": "WARN", "message": "Order dispatched", "service": "NotificationService"}
+{"timestamp": "2025-10-13 20:16:34", "level": "INFO", "message": "User registration completed", "service": "PaymentService"}
+{"timestamp": "2025-10-13 20:16:35", "level": "INFO", "message": "Order dispatched", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:16:36", "level": "INFO", "message": "User registration completed", "service": "UserService"}
+{"timestamp": "2025-10-13 20:16:37", "level": "INFO", "message": "User registration completed", "service": "AuthService"}
+{"timestamp": "2025-10-13 20:16:38", "level": "ERROR", "message": "Cache miss for key: user_123", "service": "InventoryService"}
+{"timestamp": "2025-10-13 20:16:39", "level": "WARN", "message": "Payment processed successfully", "service": "PaymentService"}
